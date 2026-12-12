@@ -11,7 +11,7 @@ rust-version = "1.91"
 
 [dependencies]
 anyhow = "1.0"
-iroh = { version = "1.4.1", default-features = false }
+iroh = { version = "1.7", default-features = false }
 iroh-metrics = "1.0.2"
 n0-error = "1.0.1"
 
